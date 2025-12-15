@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AzureFileStorageDemo": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
